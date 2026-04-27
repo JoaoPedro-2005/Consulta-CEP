@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <div class="titulo">
+                <span class="icone">📍</span>
+                <div>
+                    <h1>Consulta de CEP</h1>
+                    <p>Digite um CEP para encontrar endereço, bairro, cidade e UF.</p>
+                </div>
+            </div>
+
+            <div class="formulario">
+                <input type="text" id="cepInput" placeholder="Digite o CEP" maxlength="8">
+                <button id="btnBuscar">Buscar</button>
+            </div>
+
+            <div id="resultado" class="resultado"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
